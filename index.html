@@ -3,10 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SQL Learning App</title>
+    <title>Aprendé SQL: curso interactivo con práctica en el navegador</title>
+    <meta
+      name="description"
+      content="Aprendé SQL desde cero con teoría, ejercicios validados y retos corporativos. Escribí consultas y ejecutalas en el navegador, sin instalar nada."
+    />
+    <meta name="theme-color" content="#030712" />
+    <!-- Own tab icon: database cylinder with a selected row (the idea behind SELECT). -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='4' y1='3' x2='28' y2='29' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='%23030712'/%3E%3Cellipse cx='16' cy='9' rx='9' ry='3.6' stroke='url(%23g)' stroke-width='2'/%3E%3Cpath d='M7 9v14c0 2 4 3.6 9 3.6s9-1.6 9-3.6V9' stroke='url(%23g)' stroke-width='2'/%3E%3Cpath d='M7 14.6c0 2 4 3.6 9 3.6s9-1.6 9-3.6v3.8c0 2-4 3.6-9 3.6s-9-1.6-9-3.6z' fill='url(%23g)'/%3E%3C/svg%3E"
+    />
+    <script>
+      // Apply the saved theme before painting to avoid a flash. Dark by default.
+      try {
+        if (localStorage.getItem('aprende-sql:theme') === 'light') document.documentElement.classList.remove('dark');
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>Esta aplicación necesita JavaScript para ejecutar consultas SQL en el navegador.</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

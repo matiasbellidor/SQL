@@ -1,20 +1,33 @@
 {
   "name": "sql-learning-app",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Interactive SQL course in Spanish: theory, in-browser SQLite practice with result validation, and corporate challenges. Based on Dalto's SQL course.",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "generate:data": "node scripts/generate-data.mjs",
+    "verify": "node scripts/verify-content.mjs",
+    "check": "npm run verify && npm run build"
   },
   "dependencies": {
-    "@monaco-editor/react": "^4.7.0",
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-sql": "^6.10.0",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.4",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@lezer/highlight": "^1.2.5",
     "framer-motion": "^15.0.3",
     "lucide-react": "^1.95.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
     "sql.js": "^1.17.0",
     "zustand": "^5.1.1"
   },
